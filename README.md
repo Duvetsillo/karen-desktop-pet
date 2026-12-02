@@ -111,8 +111,9 @@ locales y, para el servicio expresivo, `voice-models/.expressive-token`. No se
 incluyen modelos, voces privadas ni los servicios originales del mantenedor.
 Sin estos recursos se mantienen disponibles el texto y la voz de Windows.
 
-El micrófono solo se abre tras una acción explícita. No se usa cámara. La interfaz
-`WakeWordDetector` admite futuros detectores; **no hay palabra clave activada**.
+El micrófono se usa para el dictado manual o, si lo activas en **Voz**, para
+escuchar localmente el nombre **Karen o Caren**. Consulta cómo activar y pausar
+la escucha en [la guía de percepción](docs/PERCEPTION.md#activación-por-nombre).
 El modo servidor no incluye TTS/STT. No se afirma que estén activos si faltan sus
 dependencias.
 
