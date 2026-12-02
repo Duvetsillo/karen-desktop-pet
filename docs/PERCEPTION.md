@@ -24,7 +24,20 @@ no el modelo. Activa reconocimiento y usa el botón de micrófono de Karen o de 
 El dictado se transcribe localmente y se envía como mensaje a tu OpenClaw. Un segundo
 clic finaliza; 1,8 segundos de silencio tras voz o 60 segundos cierran la captura.
 **Detener** cancela audio y respuesta. Windows debe permitir el micrófono a apps
-de escritorio. No se usa cámara ni hay detector de palabra clave instalado.
+de escritorio.
+
+## Activación por nombre
+
+Con el reconocimiento local configurado, habilita **Activar al decir Karen o
+Caren** en **Voz**. El indicador del micrófono muestra cuándo Karen está escuchando.
+Puedes decir «Oye, Karen, resume esto» de una vez, o decir «Karen» y dar el comando
+en los siguientes diez segundos. Solo se reconoce el nombre al inicio de la frase,
+con un saludo opcional antes.
+
+Usa **Pausar escucha** o **Detener** para cerrar la escucha continua. La aplicación
+suspende la escucha durante la reproducción de voz, el dictado manual y la captura
+de audio del PC. Antes de la activación, el reconocimiento se procesa localmente
+y el audio no se guarda ni se envía a OpenClaw.
 
 ## Escuchar videos y llamadas
 
