@@ -238,7 +238,7 @@ describe("servidor autónomo", () => {
       ).status,
     ).toBe(429);
   });
-  it("cifra y restaura la identidad de dispositivo sin guardar el bootstrap", () => {
+  it("cifra y restaura la identidad de dispositivo sin guardar el bootstrap", async () => {
     const root = directory(),
       env = {
         KAREN_GATEWAY_URL: "wss://gateway.example",
@@ -261,10 +261,12 @@ describe("servidor autónomo", () => {
       identity.deviceId,
     );
     expect(
-      restored.hostDeps().loadDeviceAuthToken!({
-        deviceId: identity.deviceId,
-        role: "operator",
-      })?.token,
+      (
+        await restored.hostDeps().loadDeviceAuthToken!({
+          deviceId: identity.deviceId,
+          role: "operator",
+        })
+      )?.token,
     ).toBe("test-only-device-secret");
     const changed = new ServerStorage(root, {
       ...env,
